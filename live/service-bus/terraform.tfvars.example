@@ -1,0 +1,23 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+company         = "acme"
+environment     = "dev"
+location        = "eastus"
+project         = "messaging"
+owner           = "platform-team"
+cost_center     = "cc-0001"
+sku             = "Standard"
+
+queues = {
+  orders = {
+    max_delivery_count = 5
+  }
+}
+
+topics = {
+  events = {
+    subscriptions = {
+      billing      = {}
+      notification = { max_delivery_count = 3 }
+    }
+  }
+}
